@@ -1,0 +1,131 @@
+.col{
+    margin-top: 10%;
+}
+
+header h1{
+    text-align: center;
+   padding: 1%;
+    
+}
+
+header, header nav{
+    background-color: (#f8f9fa);
+}
+
+.card{
+    width: 40rem !important;
+    margin: 5%;
+    margin-left: 7.5%;
+    background-color: whitesmoke;
+    border-radius: 20px !important;
+}
+
+.card img{
+    border-radius: 20px 20px 0px 0px !important;
+}
+
+.cardPresentacion img{
+    border-radius: 30px 30px 0px 0px !important;
+}
+
+.card-body{
+    padding: 2%;
+    text-align: justify;
+}
+
+.multi-collapse{
+    width: 39% !important;
+}
+
+.cardPresentacion{
+    width: 30rem !important;
+    margin-top: 1%;
+    border: 1px solid rgb(160, 160, 160);
+    border-radius: 30px;
+    background-color: rgb(207, 207, 207) ;
+}
+
+.gridContainerPresentacion{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10%;
+}
+
+.layout {
+  width: 90%;
+    margin-left: 5%;
+  display: grid;
+  grid-template-rows: repeat(2, 1fr);
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+
+  margin-top: 5%;
+  margin-bottom: 5%;
+
+  border: 1px solid black;
+  border-radius: 20px;
+  background-color: rgb(207, 207, 207);
+}
+
+.tituloCert{
+    text-align: center;
+    margin-top: -4%;
+    margin-bottom: -5%;
+}
+
+main{
+    background-color: rgb(236, 236, 236);
+    padding-bottom: 1%;
+}
+
+.w-100{
+    width: 100% !important;
+    border-radius: 20px;
+    border: 3px solid black;
+}
+
+h2{
+    text-align: center;
+    padding-top: 5%;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  filter: invert(100%) brightness(0);
+}
+
+
+footer{
+    background-color: #dbdbdb;
+    position: relative;
+    text-align: center;
+    padding: 0.4%;
+    display: flex;
+    justify-content: space-around;
+    margin-top: -4%;
+}
+
+footer div{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+footer div a{
+    color: #000000;
+}
+
+.bordes{
+    border-left: 2px solid black;
+    border-right: 2px solid black;
+    padding-left: 15%;
+    padding-right: 15%;
+}
+
+.redes{
+    margin-right: 3%;
+}
+
+.contacto{
+    margin-left: -10%;
+    padding-left: 6%;
+}

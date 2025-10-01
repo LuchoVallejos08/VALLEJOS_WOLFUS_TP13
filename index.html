@@ -4,13 +4,15 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
     <title>Document</title>
 </head>
 <body>
 <header>
+
+  <h1>Nuestros Proyectos</h1>
     <nav class="navbar navbar-expand-lg bg-body-tertiary">
   <div class="container-fluid">
-    <a class="navbar-brand" href="#">Navbar</a>
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
       <span class="navbar-toggler-icon"></span>
     </button>
@@ -20,26 +22,26 @@
           <a class="nav-link active" aria-current="page" href="#">Home</a>
         </li>
         <li class="nav-item">
-          <a class="nav-link" href="#">Link</a>
+          <a class="nav-link" href="#">Contacto</a>
         </li>
         <li class="nav-item dropdown">
           <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-            Dropdown
+            Acerca de Nosotros
           </a>
           <ul class="dropdown-menu">
-            <li><a class="dropdown-item" href="#">Action</a></li>
-            <li><a class="dropdown-item" href="#">Another action</a></li>
+            <li><a class="dropdown-item" href="#">Historia</a></li>
+            <li><a class="dropdown-item" href="#">Proyectos</a></li>
             <li><hr class="dropdown-divider"></li>
-            <li><a class="dropdown-item" href="#">Something else here</a></li>
+            <li><a class="dropdown-item" href="#">Sponsors</a></li>
           </ul>
         </li>
         <li class="nav-item">
-          <a class="nav-link disabled" aria-disabled="true">Disabled</a>
+          
         </li>
       </ul>
       <form class="d-flex" role="search">
-        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
-        <button class="btn btn-outline-success" type="submit">Search</button>
+        <input class="form-control me-2" type="search" placeholder="Buscar" aria-label="Search"/>
+        <button class="btn btn-outline-success" type="submit">Buscar</button>
       </form>
     </div>
   </div>
@@ -48,54 +50,167 @@
 
 
 <main>
+
+  <h2>Acerca de Nosotros</h2>
+
+  <div class="gridContainerPresentacion">
     <!--Card Presentacion-->
-    <div class="card" style="width: 21.5rem;">
-  <img src="imagenes/logo_Psg.png" class="card-img-top" alt="...">
+    <div class="cardPresentacion" style="width: 21.5rem;">
+  <img src="imagenes/foto_lucho.JPG" class="card-img-top" alt="...">
   <div class="card-body">
-    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
-    <p>
-  <button class="btn btn-primary" type="button" data-bs-toggle="collapse" data-bs-target="#collapseWidthExample" aria-expanded="false" aria-controls="collapseWidthExample">
-    Toggle width collapse
-  </button>
-</p>
-<div style="min-height: 120px;">
-  <div class="collapse collapse-horizontal" id="collapseWidthExample">
-    <div class="card card-body" style="width: 300px;">
-      This is some placeholder content for a horizontal collapse. It’s hidden by default and shown when triggered.
+    <p class="card-text">Luciano Vallejos es diseñador gráfico y programador en html, especializado en ilustración y codigo. Con más de 5 años de experiencia, ha trabajado en proyectos para empresas y emprendimientos locales.</p>
+   <p class="d-inline-flex gap-1">
+  <a class="btn btn-primary" data-bs-toggle="collapse" href="#multiCollapseExample1" role="button" aria-expanded="false" aria-controls="multiCollapseExample1">Ver más acerca de Luciano.</a>
+  <div class="col">
+    <div class="collapse multi-collapse" id="multiCollapseExample1">
+      <div class="card card-body">
+        Luciano disfruta de la música, el cine y la fotografía en su tiempo libre. Siempre está buscando nuevas formas de expresar su creatividad y aprender nuevas habilidades.
+      </div>
     </div>
   </div>
-</div>
   </div>
 </div>
 <!--Fin Card Presentacion-->
 
 <!--Card Presentacion-->
-    <div class="card" style="width: 21.5rem;">
-  <img src="imagenes/logo_Psg.png" class="card-img-top" alt="...">
+    <div class="cardPresentacion" style="width: 21.5rem;">
+  <img src="imagenes/foto_tatoFinal.jpg" class="card-img-top" alt="...">
   <div class="card-body">
-    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
-    <p>
-  <button class="btn btn-primary" type="button" data-bs-toggle="collapse" data-bs-target="#collapseWidthExample" aria-expanded="false" aria-controls="collapseWidthExample">
-    Toggle width collapse
-  </button>
-</p>
-<div style="min-height: 120px;">
-  <div class="collapse collapse-horizontal" id="collapseWidthExample">
-    <div class="card card-body" style="width: 300px;">
-      This is some placeholder casasasasasasssssssssssssssssssssssssssssssssssontent for a horizontal collapse. It’s hidden by default and shown when triggered.
+    <p class="card-text">Matias Wolfus es un especialista en manejo de bases de datos y gran apasionado del futbol, sus dos pasiones se combinaron cuando fue contratado para trabajar en la administracion de River Plate</p>
+    <button class="btn btn-primary" type="button" data-bs-toggle="collapse" data-bs-target="#multiCollapseExample2" aria-expanded="false" aria-controls="multiCollapseExample2">Ver más acerca de Matias.</button>
+    <div class="col">
+    <div class="collapse multi-collapse" id="multiCollapseExample2">
+      <div class="card card-body">
+        Matias disfruta de salir con amigos, ver partidos de futbol y jugar videojuegos en su tiempo libre. Siempre busca oportunidades para aprender y crecer en su carrera profesional.
+      </div>
     </div>
   </div>
-</div>
   </div>
 </div>
 <!--Fin Card Presentacion-->
+</div>
 
 
+<h2>Proyectos Destacados 2025</h2>
+<!--Presentacion Proyectos-->
+<section class="layout">
+  <div>
+                <div class="card" style="width: 18rem;">
+          <img src="imagenes/cap tp01.png" class="card-img-top" alt="...">
+          <div class="card-body">
+            <h5 class="card-title">Wolval Travel Agency</h5>
+            <p class="card-text">Diseñada por Vallejos, administrada por Wolfus.</p>
+            <a href="https://wolval.netlify.app/" class="btn btn-primary">Ver más</a>
+          </div>
+        </div>
+  </div>
+  <div>
+              <div class="card" style="width: 18rem;">
+            <img src="imagenes/cap tp02.png" class="card-img-top" alt="...">
+            <div class="card-body">
+              <h5 class="card-title">NeoLife© Industries</h5>
+              <p class="card-text">Diseñada por Vallejos, administrada por Wolfus.</p>
+              <a href="https://tp02-vallejos-wolfus.netlify.app/" class="btn btn-primary">Ver más</a>
+            </div>
+          </div>
+  </div>
+  <div>
+              <div class="card" style="width: 18rem;">
+            <img src="imagenes/cap tpPSG.png" class="card-img-top" alt="...">
+            <div class="card-body">
+              <h5 class="card-title">Paris Saint Germain Official Website</h5>
+              <p class="card-text">Diseñada por Vallejos, administrada por Wolfus.</p>
+              <a href="https://psglanding.netlify.app/" class="btn btn-primary">Ver más</a>
+            </div>
+          </div>
+  </div>
+  <div>
+              <div class="card" style="width: 18rem;">
+            <img src="imagenes/cap tp09.png" class="card-img-top" alt="...">
+            <div class="card-body">
+              <h5 class="card-title">PrimeShift Engines </h5>
+              <p class="card-text">Diseñada por Vallejos, administrada por Wolfus.</p>
+              <a href="https://vwprimeshift.netlify.app/" class="btn btn-primary">Ver más</a>
+            </div>
+          </div>
+  </div>
+  <div>
+              <div class="card" style="width: 18rem;">
+            <img src="imagenes/cap tp04.png" class="card-img-top" alt="...">
+            <div class="card-body">
+              <h5 class="card-title">Tatocho´s</h5>
+              <p class="card-text">Diseñada por Vallejos, administrada por Wolfus.</p>
+              <a href="https://recetanoquis.netlify.app/" class="btn btn-primary">Ver más</a>
+            </div>
+          </div>
+  </div>
+  <div>
+              <div class="card" style="width: 18rem;">
+            <img src="imagenes/cap tp06.png" class="card-img-top" alt="...">
+            <div class="card-body">
+              <h5 class="card-title">Tatocho's</h5>
+              <p class="card-text">Diseñada por Vallejos, administrada por Wolfus.</p>
+              <a href="https://tatocho.netlify.app/" class="btn btn-primary">Ver más</a>
+            </div>
+          </div>
+  </div>
+</section>
+<!--Fin Presentacion Proyectos-->
 
+<h2 class="tituloCert">Certificados/Diplomas</h2>
+<!--Carrusel-->
+<div id="carouselExampleIndicators" class="carousel slide" style="width: 40%;margin: 10%; margin-left: 30%;">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="3" aria-label="Slide 4"></button>
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="imagenes/9e30839f-0531-4ec4-b3a0-f8fb42126d39.png" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="imagenes/html vallejos.png" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="imagenes/seg wolfus.png" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="imagenes/sql tato.png" class="d-block w-100" alt="...">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+<!--Fin Carrusel-->
 </main>
 <footer>
-
+  <div class="contacto">
+            <h3>Contacto</h3>
+            <p>Email: luciano.vallejos@gmail.com / matias.wolfus@gmail.com</p>
+            <p>Tel: +54 11 1234-5678 / +54 11 8765-4321</p>
+            <p>Dirección: Av. Rivadavia 123, CABA, Argentina</p>
+        </div>
+        <div class="bordes">
+            <h3>Muestra de Proyectos 2025</h3>
+            <p>© 2025 Todos los derechos reservados.</p>
+            <p>Política de Privacidad | Términos de Servicio</p>
+        </div>
+        <div class="redes">
+            <h3>Redes Sociales</h3>
+            <a href="index.html">Instagram</a> |
+            <a href="index.html">Facebook</a> |
+            <a href="index.html">Twitter</a>
+        </div>
 </footer>
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
+
